@@ -25,8 +25,8 @@
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
       "title": "Единый установщик (Setup.exe)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
-      "size": 749798836,
-      "sha256": "787c5e31899b2e2a5498a032b73d7d920ade7d3ddfe982697b347725c8781014"
+      "size": 749798982,
+      "sha256": "d04f453524ae9921e32d23388f14a634a99687608420baaf9666f2cc48a557cf"
     },
     "portable": {
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
