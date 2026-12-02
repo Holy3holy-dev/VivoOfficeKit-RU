@@ -1,12 +1,13 @@
 {
   "appVersion": "7.0.6",
   "ruVersion": "RU13-R3.2",
-  "buildNumber": 130309,
+  "buildNumber": 130310,
   "versionTag": "v7.0.6-RU13-R3.2",
   "displayVersion": "7.0.6 (RU13 R3.2)",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-02",
   "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.0.6-RU13-R3.2",
   "notes": [
+    "Добавлена гибридная поддержка китайских (CN) и глобальных (Global) устройств vivo/iQOO в одном приложении: полностью бесшовное подключение по USB (автоматическое определение ro.vivo.product.overseas без переключения), мгновенный переключатель QR-кода (Китай / Глобальный) прямо под QR без перезапуска и опциональный переключатель региона аккаунта (CN / Global) в «Общих настройках» с раздельными профилями данных.",
     "Встроенный переключатель шрифта интерфейса перенесён прямо в Настройки вместо пункта «Обратная связь» (и продублирован в «Общих настройках»): выбор Inter, Системного Windows (Segoe UI), Kabel (со встроенной кириллицей), Tahoma, Verdana, Arial, Calibri, Georgia, Consolas, любого шрифта Windows или файла (.ttf/.otf/.woff2) без перезапуска.",
     "Исправлена ошибка перезаписи Everything.exe и vivo_file_drag.exe при обновлении Setup.exe поверх установленной версии (добавлена автоматическая остановка службы Everything и вспомогательных процессов в установщике, автообновлении и Удалить-Portable.exe).",
     "Исправлена работа «Удалённого доступа к файлам» (FileSearch / vivo_remote_service): добавлена установка и запуск службы Everything, драйвера Dokan2 и регистрация совместимого ключа реестра Uninstall\\pcsuite в Setup.exe и Portable.",
@@ -26,22 +27,22 @@
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
       "title": "Единый установщик (Setup.exe)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
-      "size": 749782018,
-      "sha256": "f8fcb14cfe3c398c8df136f9b929c3f29eb65a2e50c8f6b68d1997935a347ac0"
+      "size": 749782405,
+      "sha256": "bba3a7b637210c607fcf7b5788c25da07d812750dea201d9c19fee2bf7bbb07e"
     },
     "portable": {
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
       "title": "Portable-версия (Portable.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
-      "size": 815925826,
-      "sha256": "0d428ae3cc06c0c0d8176cb072eeecd5c95e1f91df6186991738a185d7478796"
+      "size": 815926271,
+      "sha256": "b1bf145e61e360dcfde33e56fb65c3eb8a1d147172e69e798dbb830c65307b15"
     },
     "russifier": {
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
       "title": "Русификатор All-in-One (7z)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
-      "size": 157036879,
-      "sha256": "5d20c7cb5733128fd1503ccaae3ea1c60e26722f8821bc2fce27cc201f5204b9"
+      "size": 157037493,
+      "sha256": "42479f694e4dc3b2811dd072c2e009f1f060d3fdc3dfb9a78028ce35eea87fc2"
     }
   }
 }
