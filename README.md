@@ -35,7 +35,7 @@
 ## 🔐 Контрольные суммы SHA-256
 
 ```text
-cbe40e34643e4f8522d6aa2aa29ce4fc7987c16ed04fbb051701e01c7ffb8884  VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe
-7ba7105bdb3e0beed0e3f20e57f2c5787808a3dabafc3067c4caf472c8818b95  VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip
-488cc2ccccdbce5c38921b17ea5f65bdb4066cd5a28d9d1c98704ff8315b73ce  VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z
+50ee41536a5ea31ccd682ff11d97b94bce329bafc849160ba7c197375666e31f  VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe
+7a3d58342e56ef2b1595d47fca755cadba254b6821b8c3490894e3ddefdc2b3e  VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip
+6ba8a150b8679b7140fa3bf531710f2f05a66294d94ba0cac7b9f352f04582a3  VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z
 ```
