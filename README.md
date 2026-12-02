@@ -6,7 +6,7 @@
 
 | Вариант | Описание | Ссылка на скачивание | Размер |
 | :--- | :--- | :--- | :--- |
-| **1. Единый установщик (`Setup.exe`)** | Полная программа с русским переводом и стандартным мастером установки. Китайскую версию заранее ставить не нужно. | [**Скачать Setup.exe**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe) | 715.0 МБ |
+| **1. Единый установщик (`Setup.exe`)** | Полная программа с русским переводом и стандартным мастером установки. Китайскую версию заранее ставить не нужно. | [**Скачать Setup.exe**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe) | 715.1 МБ |
 | **2. Portable-версия (`Portable.zip`)** | Портативная сборка (включает `pcsuite.exe` и деинсталлятор `Удалить-Portable.exe`). | [**Скачать Portable.zip**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip) | 778.1 МБ |
 | **3. Русификатор (`All-in-One.7z`)** | Для уже установленной китайской версии 7.0.6. Содержит автоматический установщик `Установить-перевод.exe` и единую папку `payload`. | [**Скачать All-in-One.7z**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z) | 149.8 МБ |
 | **4. Деинсталлятор Portable (`Удалить-Portable.exe`)** | Отдельная утилита для тех, у кого старая Portable-версия не удаляется из-за фоновых служб в Диспетчере задач (внутри нового `Portable.zip` она уже есть). | [**Скачать деинсталлятор**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-RU-Portable-Uninstaller.exe) | 81 КБ |
@@ -35,7 +35,7 @@
 ## 🔐 Контрольные суммы SHA-256
 
 ```text
-ef1109632d1ad93ae8e661c79bd77f2733273c9f750bbef2a21bb8525a5f84a5  VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe
-2e59472928778201de87254be1e4e087de54248ebdc2f0a1df80fdbb234f46ab  VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip
-490aecd193229ffdb1bed425c279f62035b3fdf60080429c0753e012cd79db35  VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z
+cbe40e34643e4f8522d6aa2aa29ce4fc7987c16ed04fbb051701e01c7ffb8884  VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe
+7ba7105bdb3e0beed0e3f20e57f2c5787808a3dabafc3067c4caf472c8818b95  VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip
+488cc2ccccdbce5c38921b17ea5f65bdb4066cd5a28d9d1c98704ff8315b73ce  VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z
 ```
