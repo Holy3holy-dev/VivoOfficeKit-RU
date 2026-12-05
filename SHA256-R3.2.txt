@@ -1,7 +1,7 @@
-a7b044d675a71ee49163f5adbd33ca21d2401a60da8cffac37573a0f2aed2935  VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe
-f79f6b75caaff5df0f3fe72dd4072d403323e624f9da36052067f5cbfc2a8b4f  VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip
-353d9375b1fd4e0c0b62d22dfb95498742af4fe8f83bfdee46ac77afaa155392  VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z
+efc9d6f80f53d500834802a300a0b8196db672b2c17d5fc64d9ba3e5199b1c4d  VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe
+2e7e37b3030eca0d132a32b3fe30c0c03af239ea616f6c935b37b3ce984b3050  VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip
+a4f60f686e094f4212e4f81108d428a982188531f673e9706b64af775ee8ff0c  VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z
 7cccce78a9c2897471eaaf0a4f3a4047e30648352fc5256657eb2874591c2b48  Удалить-Portable.exe
-a7b044d675a71ee49163f5adbd33ca21d2401a60da8cffac37573a0f2aed2935  VivoOfficeKit-7.0.6-RU13-R3.2-Setup-TEST.exe
-f79f6b75caaff5df0f3fe72dd4072d403323e624f9da36052067f5cbfc2a8b4f  VivoOfficeKit-7.0.6-RU13-R3.2-Portable-TEST.zip
-974dadbe2755035a05ef8cdc3fd2d3807328281a888f8f9fc934997bc02a9d26  VivoOfficeKit-7.0.6-RU13-R3.2-Russifier-TEST.zip
+efc9d6f80f53d500834802a300a0b8196db672b2c17d5fc64d9ba3e5199b1c4d  VivoOfficeKit-7.0.6-RU13-R3.2-Setup-TEST.exe
+2e7e37b3030eca0d132a32b3fe30c0c03af239ea616f6c935b37b3ce984b3050  VivoOfficeKit-7.0.6-RU13-R3.2-Portable-TEST.zip
+6d28f3963702be8c85c3fdbbd6c66ce50a78f7e668107e23af637642c3881127  VivoOfficeKit-7.0.6-RU13-R3.2-Russifier-TEST.zip
