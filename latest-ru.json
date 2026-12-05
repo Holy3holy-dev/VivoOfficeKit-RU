@@ -1,7 +1,7 @@
 {
   "appVersion": "7.0.6",
   "ruVersion": "RU13-R3.2",
-  "buildNumber": 130314,
+  "buildNumber": 130315,
   "versionTag": "v7.0.6-RU13-R3.2",
   "displayVersion": "7.0.6 (RU13 R3.2)",
   "publishedAt": "2026-12-05",
@@ -27,22 +27,22 @@
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
       "title": "Единый установщик (Setup.exe)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
-      "size": 749787019,
-      "sha256": "a7b044d675a71ee49163f5adbd33ca21d2401a60da8cffac37573a0f2aed2935"
+      "size": 749787568,
+      "sha256": "efc9d6f80f53d500834802a300a0b8196db672b2c17d5fc64d9ba3e5199b1c4d"
     },
     "portable": {
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
       "title": "Portable-версия (Portable.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
-      "size": 815931318,
-      "sha256": "f79f6b75caaff5df0f3fe72dd4072d403323e624f9da36052067f5cbfc2a8b4f"
+      "size": 815931927,
+      "sha256": "2e7e37b3030eca0d132a32b3fe30c0c03af239ea616f6c935b37b3ce984b3050"
     },
     "russifier": {
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
       "title": "Русификатор All-in-One (7z)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
-      "size": 157042777,
-      "sha256": "353d9375b1fd4e0c0b62d22dfb95498742af4fe8f83bfdee46ac77afaa155392"
+      "size": 157041272,
+      "sha256": "a4f60f686e094f4212e4f81108d428a982188531f673e9706b64af775ee8ff0c"
     }
   }
 }
