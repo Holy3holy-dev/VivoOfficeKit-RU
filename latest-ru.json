@@ -1,10 +1,10 @@
 {
   "appVersion": "7.0.6",
   "ruVersion": "RU13-R3.2",
-  "buildNumber": 130313,
+  "buildNumber": 130314,
   "versionTag": "v7.0.6-RU13-R3.2",
   "displayVersion": "7.0.6 (RU13 R3.2)",
-  "publishedAt": "2026-12-02",
+  "publishedAt": "2026-12-05",
   "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.0.6-RU13-R3.2",
   "notes": [
     "Добавлена гибридная поддержка китайских (CN) и глобальных (Global) устройств vivo/iQOO в одном приложении: полностью бесшовное подключение по USB (автоматическое определение ro.vivo.product.overseas без переключения), мгновенный переключатель QR-кода (Китай / Глобальный) прямо под QR без перезапуска и опциональный переключатель региона аккаунта (CN / Global) в «Общих настройках» с раздельными профилями данных.",
@@ -27,22 +27,22 @@
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
       "title": "Единый установщик (Setup.exe)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
-      "size": 749786729,
-      "sha256": "50ee41536a5ea31ccd682ff11d97b94bce329bafc849160ba7c197375666e31f"
+      "size": 749787019,
+      "sha256": "a7b044d675a71ee49163f5adbd33ca21d2401a60da8cffac37573a0f2aed2935"
     },
     "portable": {
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
       "title": "Portable-версия (Portable.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
-      "size": 815931029,
-      "sha256": "7a3d58342e56ef2b1595d47fca755cadba254b6821b8c3490894e3ddefdc2b3e"
+      "size": 815931318,
+      "sha256": "f79f6b75caaff5df0f3fe72dd4072d403323e624f9da36052067f5cbfc2a8b4f"
     },
     "russifier": {
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
       "title": "Русификатор All-in-One (7z)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
-      "size": 157039097,
-      "sha256": "6ba8a150b8679b7140fa3bf531710f2f05a66294d94ba0cac7b9f352f04582a3"
+      "size": 157042777,
+      "sha256": "353d9375b1fd4e0c0b62d22dfb95498742af4fe8f83bfdee46ac77afaa155392"
     }
   }
 }
