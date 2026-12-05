@@ -1,8 +1,8 @@
-# Vivo Office Kit 7.0.6 — Русская локализация (RU13 R3.2 · сборка 130313)
+# Vivo Office Kit 7.0.6 — Русская локализация (RU13 R3.2 · сборка 130314)
 
 Полный русский перевод программы **Vivo Office Kit 7.0.6** для **Windows** и **macOS** с гибридной поддержкой китайских (CN) и глобальных (Global) смартфонов vivo/iQOO, встроенным выбором шрифта интерфейса, автообновлением перевода через GitHub, русской расшифровкой записей диктофона (Gemini / Groq / Windows) и переводом Ассистента V, заметок и вкладки «Поиск устройства».
 
-## 📥 Скачать актуальный релиз (v7.0.6-RU13-R3.2 · сборка 130313)
+## 📥 Скачать актуальный релиз (v7.0.6-RU13-R3.2 · сборка 130314)
 
 | Вариант | Платформа | Описание | Ссылка на скачивание | Размер |
 | :--- | :--- | :--- | :--- | :--- |
@@ -16,7 +16,7 @@
 
 ---
 
-## ✨ Что нового и исправлено в RU13 R3.2 (сборка 130313)
+## ✨ Что нового и исправлено в RU13 R3.2 (сборка 130314)
 
 1. **Гибридная поддержка китайских (CN) и глобальных (Global) устройств vivo/iQOO в одном приложении**:
    - **Бесшовный USB:** снят фильтр `ro.vivo.product.overseas` — программа автоматически определяет тип подключённого по кабелю телефона (CN или Global) и передаёт правильный флаг `isOversea` без переключений.
@@ -45,12 +45,12 @@
 
 ---
 
-## 🔐 Контрольные суммы SHA-256 (сборка 130313)
+## 🔐 Контрольные суммы SHA-256 (сборка 130314)
 
 ```text
-50ee41536a5ea31ccd682ff11d97b94bce329bafc849160ba7c197375666e31f  VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe
-7a3d58342e56ef2b1595d47fca755cadba254b6821b8c3490894e3ddefdc2b3e  VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip
-6ba8a150b8679b7140fa3bf531710f2f05a66294d94ba0cac7b9f352f04582a3  VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z
+a7b044d675a71ee49163f5adbd33ca21d2401a60da8cffac37573a0f2aed2935  VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe
+f79f6b75caaff5df0f3fe72dd4072d403323e624f9da36052067f5cbfc2a8b4f  VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip
+353d9375b1fd4e0c0b62d22dfb95498742af4fe8f83bfdee46ac77afaa155392  VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z
 d6ef4b8742c65e6818c79ae7699d3b4705e41f514ebfaf8b5d9f9cbaca69468b  VivoOfficeKit-7.0.6-macOS-RU13-R3.2-Installer.zip
 7cccce78a9c2897471eaaf0a4f3a4047e30648352fc5256657eb2874591c2b48  VivoOfficeKit-RU-Portable-Uninstaller.exe
 ```
