@@ -1,59 +1,42 @@
 {
-  "appVersion": "7.0.6",
-  "ruVersion": "RU13-R3.2",
-  "buildNumber": 130317,
-  "versionTag": "v7.0.6-RU13-R3.2",
-  "displayVersion": "7.0.6 (RU13 R3.2 · 130317)",
+  "appVersion": "7.2.1",
+  "ruVersion": "RU14",
+  "buildNumber": 140100,
+  "versionTag": "v7.2.1-RU14",
+  "displayVersion": "7.2.1 (RU14 · 140100)",
   "publishedAt": "2026-12-06",
-  "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.0.6-RU13-R3.2",
+  "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.2.1-RU14",
   "notes": [
-    "Добавлен объединённый центр «Шрифт и RU» в Настройках с тремя вкладками: «Шрифт и масштаб» (регулятор масштаба интерфейса 90%–120% для 2K/4K экранов), «Приватность и меню» (отключение китайской телеметрии buryPoint/W688 со счётчиком и скрытие лишних пунктов левого меню) и «Диагностика и USB» (живой статус служб/драйверов/ADB + кнопки «Починить USB / Сбросить ADB» и «Починить службы и драйверы»).",
-    "Умное быстрое дельта-обновление (~4.2 МБ вместо 715 МБ): прямо из «Проверить наличие обновлений» программа скачивает и применяет только изменившиеся файлы перевода и патчей за ~4 секунды (работает и для Setup, и для Portable, сохраняя аккаунты и настройки).",
-    "Полностью устранена причина слёта авторизованных аккаунтов: для Global-режима изолирована вся папка appData (Cookies, SQLite database, data, config.ini), защищена очистка Cookies при обновлении, а Setup.exe больше не сбрасывает существующий config.ini.",
-    "Номер сборки (например, 7.0.6 (RU13 R3.2 · 130316)) теперь отображается в разделе «Настройки → Версия» и в окне обновлений.",
-    "Гибридная поддержка китайских (CN) и глобальных (Global) устройств vivo/iQOO в одном приложении: бесшовный USB с картой устройств по ID, мгновенный переключатель QR-кода (psuite.vivo.com.cn ↔ ru-psuite.vivo.com) без перезапуска и раздельные профили аккаунта (CN / Global) в «Общих настройках».",
-    "Встроенный переключатель шрифта интерфейса перенесён прямо в Настройки вместо пункта «Обратная связь» (и продублирован в «Общих настройках»): выбор Inter, Системного Windows (Segoe UI), Kabel (со встроенной кириллицей), Tahoma, Verdana, Arial, Calibri, Georgia, Consolas, любого шрифта Windows или файла (.ttf/.otf/.woff2) без перезапуска.",
-    "Исправлена ошибка перезаписи Everything.exe и vivo_file_drag.exe при обновлении Setup.exe поверх установленной версии (добавлена автоматическая остановка службы Everything и вспомогательных процессов в установщике, автообновлении и Удалить-Portable.exe).",
-    "Исправлена работа «Удалённого доступа к файлам» (FileSearch / vivo_remote_service): добавлена установка и запуск службы Everything, драйвера Dokan2 и регистрация совместимого ключа реестра Uninstall\\pcsuite в Setup.exe и Portable.",
-    "Исправлена установка драйверов и компонентов (pnputil.exe) в Portable-версии на 64-битной Windows: startup.cjs и components.ps1 теперь автоматически используют Sysnative вместо перенаправляемого SysWOW64.",
-    "Полная русская локализация интерфейса Vivo Office Kit 7.0.6 (RU13 R3.2), экрана трансляции vivoControl и вкладки «Поиск устройства» (включая окно «Рекомендации по защите устройства»).",
-    "Добавлен деинсталлятор и разблокировщик для Portable-версии (Удалить-Portable.exe): останавливает и выгружает фоновые службы (vivoSyncService, vivoesService, vivo_remote_watch) и процессы в Диспетчере задач, позволяя легко переместить или полностью удалить Portable-папку.",
-    "Встроена автоматическая проверка и загрузка обновлений русского перевода через GitHub (выбор между единым установщиком Setup.exe и Portable.zip прямо из программы).",
-    "Исправлен запуск программы при чистой установке единым файлом Setup.exe после полного удаления китайской версии (автоматическое создание профиля config.ini и регистрация системных служб vivoSyncService / vivoesService / vivo_remote_watch).",
-    "Исправлена потеря resources/app.asar при установке/обновлении (объединены папки recovery и payload, добавлена защита транзакции замены и автовосстановление app.asar).",
-    "Автоматическая остановка фоновых служб vivo_remote_watch / vivoControl перед установкой и обновлением.",
-    "Отключена тихая китайская автоподмена HotUpgradeManager, сбрасывавшая русский перевод.",
-    "Исправлена ошибка запуска и загрузки модуля sqlite3 при клике по всплывающему уведомлению с телефона на ПК (pc_toast.exe / Центр уведомлений Windows).",
-    "Ускорена русская расшифровка и структурирование записей диктофона через Gemini (Gemini 2.5/2.0 Flash + кэширование рабочей модели)."
+    "Обновлена официальная база до Vivo Office Kit 7.2.1: добавлены шифрование приложения и зашифрованных заметок с биометрической разблокировкой (Windows Hello: лицо / отпечаток / пароль), автоблокировка через 5 минут при сворачивании.",
+    "В Заметках (новый редактор TinyMCE 202612011420): импорт и экспорт Markdown (.md), предпросмотр рендера/исходника, автоопределение Markdown при вставке, оглавление по заголовкам, режим презентации (выход по Esc) и избранное.",
+    "Добавлены новые модули 7.2.1: окно предпросмотра виртуальной камеры (camera-preview), новые системные уведомления (notice-prompt), конвертер HEIC (heic-to), обновлённые службы SyncService, vivoesService и нативный vivoScreen (vivoScreenUI.dll + vivoScreenLauncher.exe).",
+    "Полная русская локализация 7.2.1 (перенесены 100% переводов 7.0.6, подключены 94 новых официальных русских ключа 7.2.1, допереведены все новые CN-ключи и хардкод-строки, вкладка «Поиск устройства» и экран трансляции vivoControl).",
+    "Улучшена гибридная поддержка CN + Global: сама Vivo в 7.2.1 убрала жёсткий USB-фильтр ro.vivo.product.overseas, а наша сборка дополняет её per-device картой isOversea, мгновенным тумблером QR (Китай CN ↔ Глобальный) и полной изоляцией профиля Global (%APPDATA%\\pcsuite-global-root) с защитой Cookies (defaultSession + persist:login).",
+    "Перенесён объединённый центр «Aa Шрифт и RU» в Настройках: выбор шрифта (включая Kabel с кириллицей и загрузку .ttf/.otf/.woff2), масштаб 90%–120%, отключение китайской телеметрии (buryPoint/W688), скрытие пунктов левого меню, живая диагностика и починка USB/ADB и служб.",
+    "Перенесены диктофон с расшифровкой (Gemini / Groq / встроенная речь Windows) и импортом с телефона, автоперевод Ассистента V и Заметок, а также умные дельта-обновления (Delta.zip ~17 МБ вместо 652 МБ для будущих сборок ветки 7.2.1).",
+    "При обновлении со старой версии 7.0.6 автообновление автоматически предложит полный Setup.exe или Portable.zip (с сохранением всех аккаунтов, настроек и шрифта)."
   ],
   "packages": {
+    "delta": {
+      "name": "VivoOfficeKit-7.2.1-RU14-Delta.zip",
+      "title": "⚡ Умное быстрое обновление (Delta.zip)",
+      "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Delta.zip",
+      "size": 18172445,
+      "sha256": "8bbec4b2495e28d76032f1597e5b9359087579fa06f69412c33d6c1e2d60050a"
+    },
     "setup": {
-      "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
+      "name": "VivoOfficeKit-7.2.1-RU14-Setup.exe",
       "title": "Единый установщик (Setup.exe)",
-      "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
-      "size": 749794594,
-      "sha256": "fef0e9a02200ab8d46aa57bf3ffa0b2a4258684ef401d796c4b3eeae51c2f95c"
+      "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Setup.exe",
+      "size": 684186781,
+      "sha256": "990e3e3898791e913ca4eec41663743b2b7b2d4c732d6108d5dfbaa6089df101"
     },
     "portable": {
-      "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
+      "name": "VivoOfficeKit-7.2.1-RU14-Portable.zip",
       "title": "Portable-версия (Portable.zip)",
-      "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
-      "size": 815938903,
-      "sha256": "b36ac589ceb4a6faf39a5a416bed56960cbcfebb5a702adaabf9ff75db3fa410"
-    },
-    "russifier": {
-      "name": "VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
-      "title": "Русификатор All-in-One (7z)",
-      "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
-      "size": 157046572,
-      "sha256": "458401ccf6519e58086b6241b19b8bd397dd8c4c9157d8739601a1637be65c13"
-    },
-    "delta": {
-      "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Delta.zip",
-      "title": "⚡ Умное быстрое обновление (Delta.zip)",
-      "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Delta.zip",
-      "size": 4384362,
-      "sha256": "523df4932c8075fd946afcc7455a2d28a6ea5c90fa6263fadba4f9fd88466d47"
+      "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Portable.zip",
+      "size": 679123019,
+      "sha256": "06dd1f50d3512274848d00373dcd9f90d36a839f815c00bcaab2c2d80dc941ca"
     }
   }
 }
