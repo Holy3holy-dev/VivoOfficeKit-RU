@@ -1,13 +1,16 @@
 {
   "appVersion": "7.0.6",
   "ruVersion": "RU13-R3.2",
-  "buildNumber": 130315,
+  "buildNumber": 130316,
   "versionTag": "v7.0.6-RU13-R3.2",
-  "displayVersion": "7.0.6 (RU13 R3.2)",
-  "publishedAt": "2026-12-05",
+  "displayVersion": "7.0.6 (RU13 R3.2 · 130316)",
+  "publishedAt": "2026-12-06",
   "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.0.6-RU13-R3.2",
   "notes": [
-    "Добавлена гибридная поддержка китайских (CN) и глобальных (Global) устройств vivo/iQOO в одном приложении: полностью бесшовное подключение по USB (автоматическое определение ro.vivo.product.overseas без переключения), мгновенный переключатель QR-кода (Китай / Глобальный) прямо под QR без перезапуска и опциональный переключатель региона аккаунта (CN / Global) в «Общих настройках» с раздельными профилями данных.",
+    "Добавлено умное быстрое дельта-обновление (~4 МБ вместо 715 МБ): прямо из «Проверить наличие обновлений» программа теперь скачивает и применяет только изменившиеся файлы перевода и патчей (работает и для Setup, и для Portable, сохраняя аккаунты и настройки).",
+    "Полностью устранена причина слёта авторизованных аккаунтов: для Global-режима изолирована вся папка appData (Cookies, SQLite database, data, config.ini), защищена очистка Cookies при обновлении, а Setup.exe больше не сбрасывает существующий config.ini.",
+    "Номер сборки (например, 7.0.6 (RU13 R3.2 · 130316)) теперь отображается в разделе «Настройки → Версия» и в окне обновлений.",
+    "Гибридная поддержка китайских (CN) и глобальных (Global) устройств vivo/iQOO в одном приложении: бесшовный USB с картой устройств по ID, мгновенный переключатель QR-кода (psuite.vivo.com.cn ↔ ru-psuite.vivo.com) без перезапуска и раздельные профили аккаунта (CN / Global) в «Общих настройках».",
     "Встроенный переключатель шрифта интерфейса перенесён прямо в Настройки вместо пункта «Обратная связь» (и продублирован в «Общих настройках»): выбор Inter, Системного Windows (Segoe UI), Kabel (со встроенной кириллицей), Tahoma, Verdana, Arial, Calibri, Georgia, Consolas, любого шрифта Windows или файла (.ttf/.otf/.woff2) без перезапуска.",
     "Исправлена ошибка перезаписи Everything.exe и vivo_file_drag.exe при обновлении Setup.exe поверх установленной версии (добавлена автоматическая остановка службы Everything и вспомогательных процессов в установщике, автообновлении и Удалить-Portable.exe).",
     "Исправлена работа «Удалённого доступа к файлам» (FileSearch / vivo_remote_service): добавлена установка и запуск службы Everything, драйвера Dokan2 и регистрация совместимого ключа реестра Uninstall\\pcsuite в Setup.exe и Portable.",
@@ -27,22 +30,29 @@
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
       "title": "Единый установщик (Setup.exe)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe",
-      "size": 749787568,
-      "sha256": "efc9d6f80f53d500834802a300a0b8196db672b2c17d5fc64d9ba3e5199b1c4d"
+      "size": 749794594,
+      "sha256": "fef0e9a02200ab8d46aa57bf3ffa0b2a4258684ef401d796c4b3eeae51c2f95c"
     },
     "portable": {
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
       "title": "Portable-версия (Portable.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip",
-      "size": 815931927,
-      "sha256": "2e7e37b3030eca0d132a32b3fe30c0c03af239ea616f6c935b37b3ce984b3050"
+      "size": 815938903,
+      "sha256": "b36ac589ceb4a6faf39a5a416bed56960cbcfebb5a702adaabf9ff75db3fa410"
     },
     "russifier": {
       "name": "VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
       "title": "Русификатор All-in-One (7z)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z",
-      "size": 157041272,
-      "sha256": "a4f60f686e094f4212e4f81108d428a982188531f673e9706b64af775ee8ff0c"
+      "size": 157046572,
+      "sha256": "458401ccf6519e58086b6241b19b8bd397dd8c4c9157d8739601a1637be65c13"
+    },
+    "delta": {
+      "name": "VivoOfficeKit-7.0.6-RU13-R3.2-Delta.zip",
+      "title": "⚡ Умное быстрое обновление (Delta.zip)",
+      "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.0.6-RU13-R3.2/VivoOfficeKit-7.0.6-RU13-R3.2-Delta.zip",
+      "size": 4373721,
+      "sha256": "92796c7a7d3d9152c14d8ae98b28f9d44827362621530e7a370d1c7c47b2e099"
     }
   }
 }
