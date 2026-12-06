@@ -1,9 +1,9 @@
 {
   "appVersion": "7.2.1",
   "ruVersion": "RU14",
-  "buildNumber": 140100,
+  "buildNumber": 140101,
   "versionTag": "v7.2.1-RU14",
-  "displayVersion": "7.2.1 (RU14 · 140100)",
+  "displayVersion": "7.2.1 (RU14 · 140101)",
   "publishedAt": "2026-12-06",
   "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.2.1-RU14",
   "notes": [
@@ -13,7 +13,8 @@
     "Полная русская локализация 7.2.1 (перенесены 100% переводов 7.0.6, подключены 94 новых официальных русских ключа 7.2.1, допереведены все новые CN-ключи и хардкод-строки, вкладка «Поиск устройства» и экран трансляции vivoControl).",
     "Улучшена гибридная поддержка CN + Global: сама Vivo в 7.2.1 убрала жёсткий USB-фильтр ro.vivo.product.overseas, а наша сборка дополняет её per-device картой isOversea, мгновенным тумблером QR (Китай CN ↔ Глобальный) и полной изоляцией профиля Global (%APPDATA%\\pcsuite-global-root) с защитой Cookies (defaultSession + persist:login).",
     "Перенесён объединённый центр «Aa Шрифт и RU» в Настройках: выбор шрифта (включая Kabel с кириллицей и загрузку .ttf/.otf/.woff2), масштаб 90%–120%, отключение китайской телеметрии (buryPoint/W688), скрытие пунктов левого меню, живая диагностика и починка USB/ADB и служб.",
-    "Перенесены диктофон с расшифровкой (Gemini / Groq / встроенная речь Windows) и импортом с телефона, автоперевод Ассистента V и Заметок, а также умные дельта-обновления (Delta.zip ~17 МБ вместо 652 МБ для будущих сборок ветки 7.2.1).",
+    "Перенесены диктофон с расшифровкой (Gemini / Groq / встроенная речь Windows) и импортом с телефона, автоперевод Ассистента V и Заметок, а также умные дельта-обновления (Delta.zip ~20 МБ вместо 652 МБ для будущих сборок ветки 7.2.1).",
+    "Сборка 140101: исправлен белый экран на старте (защищены все встроенные Lottie JSON.parse в бандлах, добавлена автопроверка 2061 вызова JSON.parse и живая проверка рендера в Chromium).",
     "При обновлении со старой версии 7.0.6 автообновление автоматически предложит полный Setup.exe или Portable.zip (с сохранением всех аккаунтов, настроек и шрифта)."
   ],
   "packages": {
@@ -21,22 +22,22 @@
       "name": "VivoOfficeKit-7.2.1-RU14-Delta.zip",
       "title": "⚡ Умное быстрое обновление (Delta.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Delta.zip",
-      "size": 18172445,
-      "sha256": "8bbec4b2495e28d76032f1597e5b9359087579fa06f69412c33d6c1e2d60050a"
+      "size": 21157799,
+      "sha256": "44e85067517b5aac6996f6f3c5f10a39457cec22473ad9a6c53675d6555a71f0"
     },
     "setup": {
       "name": "VivoOfficeKit-7.2.1-RU14-Setup.exe",
       "title": "Единый установщик (Setup.exe)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Setup.exe",
-      "size": 684186781,
-      "sha256": "990e3e3898791e913ca4eec41663743b2b7b2d4c732d6108d5dfbaa6089df101"
+      "size": 684181946,
+      "sha256": "03f082317aab6df4313f4413a76e65e886b416c9913e54d3ea8083694a068221"
     },
     "portable": {
       "name": "VivoOfficeKit-7.2.1-RU14-Portable.zip",
       "title": "Portable-версия (Portable.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Portable.zip",
-      "size": 679123019,
-      "sha256": "06dd1f50d3512274848d00373dcd9f90d36a839f815c00bcaab2c2d80dc941ca"
+      "size": 679119402,
+      "sha256": "d81fbb44c41b6983d8d3fb8e9520661e473da2d56da8b32b467c89ab18dae4d5"
     }
   }
 }
