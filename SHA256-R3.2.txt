@@ -1,4 +1,4 @@
-92796c7a7d3d9152c14d8ae98b28f9d44827362621530e7a370d1c7c47b2e099  VivoOfficeKit-7.0.6-RU13-R3.2-Delta.zip
+523df4932c8075fd946afcc7455a2d28a6ea5c90fa6263fadba4f9fd88466d47  VivoOfficeKit-7.0.6-RU13-R3.2-Delta.zip
 fef0e9a02200ab8d46aa57bf3ffa0b2a4258684ef401d796c4b3eeae51c2f95c  VivoOfficeKit-7.0.6-RU13-R3.2-Setup.exe
 b36ac589ceb4a6faf39a5a416bed56960cbcfebb5a702adaabf9ff75db3fa410  VivoOfficeKit-7.0.6-RU13-R3.2-Portable.zip
 458401ccf6519e58086b6241b19b8bd397dd8c4c9157d8739601a1637be65c13  VivoOfficeKit-7.0.6-RU13-R3.2-All-in-One.7z
