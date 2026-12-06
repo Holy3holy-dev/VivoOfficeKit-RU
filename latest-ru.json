@@ -1,12 +1,13 @@
 {
   "appVersion": "7.2.1",
   "ruVersion": "RU14",
-  "buildNumber": 140102,
+  "buildNumber": 140103,
   "versionTag": "v7.2.1-RU14",
-  "displayVersion": "7.2.1 (RU14 · 140102)",
+  "displayVersion": "7.2.1 (RU14 · 140103)",
   "publishedAt": "2026-12-06",
   "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.2.1-RU14",
   "notes": [
+    "Сборка 140103: исправлено наложение длинных русских названий (например, «Изображения») на пятизначные счётчики в левой панели «Файлы» и меню VLeftbarMenuItem (панель расширена до 224px с адаптивным flex-контейнером .fm-main, добавлена защита от переполнения текста).",
     "Обновлена официальная база до Vivo Office Kit 7.2.1: добавлены шифрование приложения и зашифрованных заметок с биометрической разблокировкой (Windows Hello: лицо / отпечаток / пароль), автоблокировка через 5 минут при сворачивании.",
     "В Заметках (новый редактор TinyMCE 202612011420): импорт и экспорт Markdown (.md), предпросмотр рендера/исходника, автоопределение Markdown при вставке, оглавление по заголовкам, режим презентации (выход по Esc) и избранное.",
     "Добавлены новые модули 7.2.1: окно предпросмотра виртуальной камеры (camera-preview), новые системные уведомления (notice-prompt), конвертер HEIC (heic-to), обновлённые службы SyncService, vivoesService и нативный vivoScreen (vivoScreenUI.dll + vivoScreenLauncher.exe).",
@@ -23,8 +24,8 @@
       "name": "VivoOfficeKit-7.2.1-RU14-Delta.zip",
       "title": "⚡ Умное быстрое обновление (Delta.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Delta.zip",
-      "size": 21158506,
-      "sha256": "9b7bc31cbab617594d7def9039e114604f1250e2b0c9ac780e57ad90acdee3f7"
+      "size": 21158929,
+      "sha256": "c5687118957033ad5a2983970848b381a2ed9387e53be8f35b508c34fe9ac134"
     },
     "setup": {
       "name": "VivoOfficeKit-7.2.1-RU14-Setup.exe",
