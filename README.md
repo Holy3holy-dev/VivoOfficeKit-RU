@@ -1,6 +1,6 @@
 # Vivo Office Kit 7.2.1 — Русская локализация (RU14 · сборка 140109)
 
-Полный русский перевод программы **Vivo Office Kit 7.2.1** для **Windows 64-bit** с гибридной поддержкой китайских (CN) и глобальных (Global) смартфонов vivo/iQOO, объединённым центром настроек «Aa Шрифт и RU», защитой авторизованных аккаунтов, диагностикой и починкой USB/ADB, умными быстрыми дельта-обновлениями через GitHub, русской расшифровкой записей диктофона (Gemini / Groq / Windows) и переводом Ассистента V, заметок и вкладки «Поиск устройства».
+Полный русский перевод программы **Vivo Office Kit 7.2.1** для **Windows 64-bit** и **macOS (Apple Silicon M1–M4 / Intel)** с гибридной поддержкой китайских (CN) и глобальных (Global) смартфонов vivo/iQOO, объединённым центром настроек «Aa Шрифт и RU», защитой авторизованных аккаунтов, автопереводом Ассистента V и полным переводом вкладки «Поиск устройства» (а на Windows также с диагностикой USB/ADB, умными быстрыми дельта-обновлениями и русской расшифровкой диктофона).
 
 ## 📥 Скачать актуальный релиз (v7.2.1-RU14 · сборка 140109)
 
@@ -10,9 +10,10 @@
 | **2. Portable-версия (`Portable.zip`)** | Windows x64 | Портативная сборка 7.2.1 без установки в систему (включает `pcsuite.exe` и деинсталлятор `Удалить-Portable.exe`). | [**Скачать Portable.zip**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Portable.zip) | 647.7 МБ |
 | **⚡ Дельта-обновление (`Delta.zip`)** | Windows x64 | База быстрых умных обновлений для уже установленной сборки 7.2.1 (применяется за ~5 секунд прямо из Настроек). | [**Скачать Delta.zip**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Delta.zip) | 21.3 МБ |
 | **3. Деинсталлятор Portable** | Windows x64 | Отдельная утилита (`Удалить-Portable.exe`) для остановки служб и удаления Portable-папки (в `Portable.zip` уже встроена). | [**Скачать деинсталлятор**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-RU-Portable-Uninstaller.exe) | 19.5 КБ |
+| **4. Установщик перевода для macOS** | macOS 10.13+ (Apple Silicon M1–M4 / Intel) | Универсальный установщик в 1 клик (`Установить.command` + `Восстановить_оригинал.command`) поверх оригинального Vivo Office Kit 7.2.1 CN. Нативное верхнее меню macOS, гибрид CN + Global, центр «Aa Шрифт и RU», автоперевод Ассистента V. Не требует Python/Xcode CLT. | [**Скачать macOS-RU14-Installer.zip**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-macOS-RU14-Installer.zip) | 30.5 МБ |
 
 🔗 [**Страница релиза v7.2.1-RU14 на GitHub Releases**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.2.1-RU14)  
-📦 Предыдущая ветка 7.0.6 (включая экспериментальный пакет для macOS): [`v7.0.6-RU13-R3.2`](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.0.6-RU13-R3.2)
+📦 Предыдущая архивная ветка 7.0.6: [`v7.0.6-RU13-R3.2`](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.0.6-RU13-R3.2)
 
 ---
 
@@ -40,4 +41,5 @@
 daefe04818e6f467423783ed975dc4f7fbc7b7b73af102c91a1369b440f7f29d  VivoOfficeKit-7.2.1-RU14-Setup.exe
 2ba1f73c16291836154472529d1c3f0bd9aa2b595d2f43025aed237f769ac2bc  VivoOfficeKit-7.2.1-RU14-Portable.zip
 7cccce78a9c2897471eaaf0a4f3a4047e30648352fc5256657eb2874591c2b48  VivoOfficeKit-RU-Portable-Uninstaller.exe
+f4c5c224db2b864cc3b5528c3de840d2f3ce0b280aaf561fdb2b227c1e070f76  VivoOfficeKit-7.2.1-macOS-RU14-Installer.zip
 ```
