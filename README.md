@@ -1,14 +1,14 @@
-# Vivo Office Kit 7.2.1 — Русская локализация (RU14 · сборка 140102)
+# Vivo Office Kit 7.2.1 — Русская локализация (RU14 · сборка 140108)
 
 Полный русский перевод программы **Vivo Office Kit 7.2.1** для **Windows 64-bit** с гибридной поддержкой китайских (CN) и глобальных (Global) смартфонов vivo/iQOO, объединённым центром настроек «Aa Шрифт и RU», защитой авторизованных аккаунтов, диагностикой и починкой USB/ADB, умными быстрыми дельта-обновлениями через GitHub, русской расшифровкой записей диктофона (Gemini / Groq / Windows) и переводом Ассистента V, заметок и вкладки «Поиск устройства».
 
-## 📥 Скачать актуальный релиз (v7.2.1-RU14 · сборка 140102)
+## 📥 Скачать актуальный релиз (v7.2.1-RU14 · сборка 140108)
 
 | Вариант | Платформа | Описание | Ссылка на скачивание | Размер |
 | :--- | :--- | :--- | :--- | :--- |
 | **1. Единый установщик (`Setup.exe`)** | Windows x64 | Полная программа 7.2.1 с русским переводом, драйверами (`Everything`, `Dokan2`, службы) и сохранением аккаунтов. Китайскую версию заранее ставить не нужно. | [**Скачать Setup.exe**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Setup.exe) | 652.5 МБ |
 | **2. Portable-версия (`Portable.zip`)** | Windows x64 | Портативная сборка 7.2.1 без установки в систему (включает `pcsuite.exe` и деинсталлятор `Удалить-Portable.exe`). | [**Скачать Portable.zip**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Portable.zip) | 647.7 МБ |
-| **⚡ Дельта-обновление (`Delta.zip`)** | Windows x64 | База быстрых умных обновлений для уже установленной сборки 7.2.1 (применяется за ~5 секунд прямо из Настроек). | [**Скачать Delta.zip**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Delta.zip) | 20.2 МБ |
+| **⚡ Дельта-обновление (`Delta.zip`)** | Windows x64 | База быстрых умных обновлений для уже установленной сборки 7.2.1 (применяется за ~5 секунд прямо из Настроек). | [**Скачать Delta.zip**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Delta.zip) | 21.3 МБ |
 | **3. Деинсталлятор Portable** | Windows x64 | Отдельная утилита (`Удалить-Portable.exe`) для остановки служб и удаления Portable-папки (в `Portable.zip` уже встроена). | [**Скачать деинсталлятор**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-RU-Portable-Uninstaller.exe) | 19.5 КБ |
 
 🔗 [**Страница релиза v7.2.1-RU14 на GitHub Releases**](https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.2.1-RU14)  
@@ -16,7 +16,7 @@
 
 ---
 
-## ✨ Что нового в 7.2.1 (RU14 · сборка 140102)
+## ✨ Что нового в 7.2.1 (RU14 · сборка 140108)
 
 1. **Новая официальная база Vivo Office Kit 7.2.1**:
    - **Шифрование и биометрия (`Windows Hello`):** защита приложения и зашифрованных заметок по отпечатку пальца, лицу или паролю аккаунта, с автоблокировкой через 5 минут после сворачивания.
@@ -33,11 +33,11 @@
 
 ---
 
-## 🔐 Контрольные суммы SHA-256 (сборка 140102)
+## 🔐 Контрольные суммы SHA-256 (сборка 140108)
 
 ```text
-9b7bc31cbab617594d7def9039e114604f1250e2b0c9ac780e57ad90acdee3f7  VivoOfficeKit-7.2.1-RU14-Delta.zip
-78951f5634d5e15f148edc674fa5c9fba0ae4e1d7309691555cf3eddb46c0040  VivoOfficeKit-7.2.1-RU14-Setup.exe
-7fe3938963c49c4804787b0e73c5f21670482979a3e65fb5eb89a301faad2938  VivoOfficeKit-7.2.1-RU14-Portable.zip
+17cabae2e90bc9de90d58eba497d654cb88b9e117c6ea784de77672f75badcbb  VivoOfficeKit-7.2.1-RU14-Delta.zip
+4e2d971aaca7a8724c26fc3897d677891effd6634ab5439465ea41a38c5821ec  VivoOfficeKit-7.2.1-RU14-Setup.exe
+2d0fe2a57a711a2ebbef6748f7b53bc68f094aef7915b8a91ce19cc9341142a7  VivoOfficeKit-7.2.1-RU14-Portable.zip
 7cccce78a9c2897471eaaf0a4f3a4047e30648352fc5256657eb2874591c2b48  VivoOfficeKit-RU-Portable-Uninstaller.exe
 ```
