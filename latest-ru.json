@@ -1,12 +1,13 @@
 {
   "appVersion": "7.2.1",
   "ruVersion": "RU14",
-  "buildNumber": 140108,
+  "buildNumber": 140109,
   "versionTag": "v7.2.1-RU14",
-  "displayVersion": "7.2.1 (RU14 · 140108)",
+  "displayVersion": "7.2.1 (RU14 · 140109)",
   "publishedAt": "2026-12-07",
   "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.2.1-RU14",
   "notes": [
+    "Сборка 140109: переведена системная категория задач «待办列表» → «Список задач» (и 5 дефолтных цветов в getQueryTodosCategory), исправлен заголовок «Категории задач» в Настройках → Календарь, переведены хлебные крошки Заметок («Размер шрифта по умолчанию», «Горячие клавиши»), «Получать уведомления» и «Перейти к системным настройкам» в Общих настройках, а также ~40 строк Настроек (Галерея, Календарь, Диктофон, ошибки файлов).",
     "Обновлена официальная база до Vivo Office Kit 7.2.1: добавлены шифрование приложения и зашифрованных заметок с биометрической разблокировкой (Windows Hello: лицо / отпечаток / пароль), автоблокировка через 5 минут при сворачивании.",
     "В Заметках (новый редактор TinyMCE 202612011420): импорт и экспорт Markdown (.md), предпросмотр рендера/исходника, автоопределение Markdown при вставке, оглавление по заголовкам, режим презентации (выход по Esc) и избранное.",
     "Добавлены новые модули 7.2.1: окно предпросмотра виртуальной камеры (camera-preview), новые системные уведомления (notice-prompt), конвертер HEIC (heic-to), обновлённые службы SyncService, vivoesService и нативный vivoScreen (vivoScreenUI.dll + vivoScreenLauncher.exe).",
@@ -29,8 +30,8 @@
       "name": "VivoOfficeKit-7.2.1-RU14-Delta.zip",
       "title": "⚡ Умное быстрое обновление (Delta.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Delta.zip",
-      "size": 22321163,
-      "sha256": "17cabae2e90bc9de90d58eba497d654cb88b9e117c6ea784de77672f75badcbb"
+      "size": 22321465,
+      "sha256": "e29faae0a80696202599b6df52f1c519a1c90110b5df312dfdb23a4633d1f2e8"
     },
     "setup": {
       "name": "VivoOfficeKit-7.2.1-RU14-Setup.exe",
