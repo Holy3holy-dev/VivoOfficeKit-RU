@@ -1,5 +1,5 @@
-d7ee6f8ee6b8efa43041494608674b22210ff6fd2e48e6d5bdc663508a63c072  VivoOfficeKit-7.2.1-RU14-Delta.zip
-169bbe3c1b7c16c641bdb3ad37e8baccae30f88881cc1eb3a62ee9b556c8b8c1  VivoOfficeKit-7.2.1-RU14-Setup.exe
-33b8e4b4287580b688516ef07a2ce1a8d895c77b318eed77143d2443b3f913e7  VivoOfficeKit-7.2.1-RU14-Portable.zip
+3229ed2d8d6ba47dc94db86f377d27915b4987033cad29c69a2cf787812b39fe  VivoOfficeKit-7.2.1-RU14-Delta.zip
+4545a92066d63a12810b54805157a47f4adedd2351f19e5a884ef00ae521a7f7  VivoOfficeKit-7.2.1-RU14-Setup.exe
+58ead6375ef3a8b4c2bde805955c79f4a5dbdbe3f8bab70adb5f87fead1dfaa1  VivoOfficeKit-7.2.1-RU14-Portable.zip
 7cccce78a9c2897471eaaf0a4f3a4047e30648352fc5256657eb2874591c2b48  Удалить-Portable.exe
 0c3ad015b6e3b97505cd3591fb9e3fc261dad798a4278aa9288703919d705fd5  VivoOfficeKit-7.2.1-macOS-RU14-Installer.zip
