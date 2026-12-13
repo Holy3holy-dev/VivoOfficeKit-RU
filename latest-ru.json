@@ -1,12 +1,13 @@
 {
   "appVersion": "7.2.1",
   "ruVersion": "RU14",
-  "buildNumber": 140111,
+  "buildNumber": 140112,
   "versionTag": "v7.2.1-RU14",
-  "displayVersion": "7.2.1 (RU14 · 140111)",
-  "publishedAt": "2026-12-09",
+  "displayVersion": "7.2.1 (RU14 · 140112)",
+  "publishedAt": "2026-12-13",
   "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.2.1-RU14",
   "notes": [
+    "Сборка 140112 (Windows + macOS · фикс перевода дублирования экрана и нативных модулей): восстановлен русский язык во всех нативных Qt-модулях 7.2.1 (дублирование экрана vivoScreen, виртуальная камера vivoCamera, звонки phonecall) без модификации подписанных DLL vivo — возвращены и расширены хуки handleExEnv и launchMirrorProcess (main.js + app-connection.js), добавлена синхронизация языковых ключей в базовом config.json для изолированного Global-профиля (ru-region-main.cjs) и защита пользовательского порядка вкладок (moduleSort) в CN-режиме.",
     "Сборка 140111 (Windows · фикс Диктофона / Groq API): запросы распознавания речи и обработки текста переведены на стек Chromium (electron.net.request) с автоматической поддержкой системного прокси Windows (v2rayN, Hiddify, Nekobox, Clash, PAC); исправлено чтение ru-online.json в Global-профиле (подхватывается ключ, сохранённый в %APPDATA%\\pcsuite\\ru-online.json); добавлена автоконвертация неподдерживаемых форматов (.amr/.aac) и записей >24 МБ через встроенный ffmpeg.exe; вместо глухой заглушки «Ошибка службы. Повторите попытку позже» теперь показывается точная причина на русском (403 геоблок / 401 ключ / 413 размер / 429 лимит / сеть); в панель настроек Диктофона добавлена кнопка «Проверить» для мгновенной проверки ключа и доступа к Groq/Gemini/Windows.",
     "Обновлена официальная база до Vivo Office Kit 7.2.1: добавлены шифрование приложения и зашифрованных заметок с биометрической разблокировкой (Windows Hello: лицо / отпечаток / пароль), автоблокировка через 5 минут при сворачивании.",
     "В Заметках (новый редактор TinyMCE 202612011420): импорт и экспорт Markdown (.md), предпросмотр рендера/исходника, автоопределение Markdown при вставке, оглавление по заголовкам, режим презентации (выход по Esc) и избранное.",
@@ -32,22 +33,22 @@
       "name": "VivoOfficeKit-7.2.1-RU14-Delta.zip",
       "title": "⚡ Умное быстрое обновление (Delta.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Delta.zip",
-      "size": 22325962,
-      "sha256": "3229ed2d8d6ba47dc94db86f377d27915b4987033cad29c69a2cf787812b39fe"
+      "size": 22326524,
+      "sha256": "e14c0e2fb6a48e3fa061a3d6a1a795810d7b304e4e7dd5aa0c651be3c1a4dd8e"
     },
     "setup": {
       "name": "VivoOfficeKit-7.2.1-RU14-Setup.exe",
       "title": "Единый установщик (Setup.exe)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Setup.exe",
-      "size": 684197562,
-      "sha256": "4545a92066d63a12810b54805157a47f4adedd2351f19e5a884ef00ae521a7f7"
+      "size": 684198943,
+      "sha256": "57d613642e3fec461f236b494283b1b55987d804ac12aeda33c5efae1e75b935"
     },
     "portable": {
       "name": "VivoOfficeKit-7.2.1-RU14-Portable.zip",
       "title": "Portable-версия (Portable.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Portable.zip",
-      "size": 679133127,
-      "sha256": "58ead6375ef3a8b4c2bde805955c79f4a5dbdbe3f8bab70adb5f87fead1dfaa1"
+      "size": 679132890,
+      "sha256": "6d160cbe3ab8fcf50c333bb444a281ce19fa7c3960f8f548f0f324c293a6c4c9"
     }
   }
 }
