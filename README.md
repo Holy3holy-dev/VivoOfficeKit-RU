@@ -1,8 +1,8 @@
-# Vivo Office Kit 7.2.1 — Русская локализация (RU14 · сборка 140111)
+# Vivo Office Kit 7.2.1 — Русская локализация (RU14 · сборка 140112)
 
 Полный русский перевод программы **Vivo Office Kit 7.2.1** для **Windows 64-bit** и **macOS (Apple Silicon M1–M4 / Intel)** с гибридной поддержкой китайских (CN) и глобальных (Global) смартфонов vivo/iQOO, объединённым центром настроек «Aa Шрифт и RU», защитой авторизованных аккаунтов, автопереводом Ассистента V и полным переводом вкладки «Поиск устройства» (а на Windows также с диагностикой USB/ADB, умными быстрыми дельта-обновлениями и русской расшифровкой диктофона).
 
-## 📥 Скачать актуальный релиз (v7.2.1-RU14 · сборка 140111)
+## 📥 Скачать актуальный релиз (v7.2.1-RU14 · сборка 140112)
 
 | Вариант | Платформа | Описание | Ссылка на скачивание | Размер |
 | :--- | :--- | :--- | :--- | :--- |
@@ -17,7 +17,7 @@
 
 ---
 
-## ✨ Что нового в 7.2.1 (RU14 · сборка 140111)
+## ✨ Что нового в 7.2.1 (RU14 · сборка 140112)
 
 1. **Новая официальная база Vivo Office Kit 7.2.1**:
    - **Шифрование и биометрия (`Windows Hello`):** защита приложения и зашифрованных заметок по отпечатку пальца, лицу или паролю аккаунта, с автоблокировкой через 5 минут после сворачивания.
@@ -34,12 +34,12 @@
 
 ---
 
-## 🔐 Контрольные суммы SHA-256 (сборка 140111)
+## 🔐 Контрольные суммы SHA-256 (сборка 140112)
 
 ```text
-3229ed2d8d6ba47dc94db86f377d27915b4987033cad29c69a2cf787812b39fe  VivoOfficeKit-7.2.1-RU14-Delta.zip
-4545a92066d63a12810b54805157a47f4adedd2351f19e5a884ef00ae521a7f7  VivoOfficeKit-7.2.1-RU14-Setup.exe
-58ead6375ef3a8b4c2bde805955c79f4a5dbdbe3f8bab70adb5f87fead1dfaa1  VivoOfficeKit-7.2.1-RU14-Portable.zip
+e14c0e2fb6a48e3fa061a3d6a1a795810d7b304e4e7dd5aa0c651be3c1a4dd8e  VivoOfficeKit-7.2.1-RU14-Delta.zip
+57d613642e3fec461f236b494283b1b55987d804ac12aeda33c5efae1e75b935  VivoOfficeKit-7.2.1-RU14-Setup.exe
+6d160cbe3ab8fcf50c333bb444a281ce19fa7c3960f8f548f0f324c293a6c4c9  VivoOfficeKit-7.2.1-RU14-Portable.zip
 7cccce78a9c2897471eaaf0a4f3a4047e30648352fc5256657eb2874591c2b48  VivoOfficeKit-RU-Portable-Uninstaller.exe
-0c3ad015b6e3b97505cd3591fb9e3fc261dad798a4278aa9288703919d705fd5  VivoOfficeKit-7.2.1-macOS-RU14-Installer.zip
+ad281c44b51ce38d0d6c4b90a14d58d807e00b0ffabb74c311965358c6ba96a0  VivoOfficeKit-7.2.1-macOS-RU14-Installer.zip
 ```
