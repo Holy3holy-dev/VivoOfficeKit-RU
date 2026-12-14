@@ -1,13 +1,14 @@
 {
   "appVersion": "7.2.1",
   "ruVersion": "RU14",
-  "buildNumber": 140115,
+  "buildNumber": 140116,
   "versionTag": "v7.2.1-RU14",
-  "displayVersion": "7.2.1 (RU14 · 140115)",
-  "publishedAt": "2026-12-13",
+  "displayVersion": "7.2.1 (RU14 · 140116)",
+  "publishedAt": "2026-12-14",
   "releasePageUrl": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/tag/v7.2.1-RU14",
   "notes": [
-    "Сборка 140115 (Windows + macOS · оптимизация производительности UI, фикс кнопки «Проверить» в Диктофоне и кнопка «Пропустить сборку»): устранён главный источник периодических тормозов и фризов интерфейса — вырезан устаревший инлайн-скрипт Диктофона из index.html, child-window.html и редактора Заметок TinyMCE (где MutationObserver без debounce вызывал принудительный reflow на каждое нажатие клавиши и скролл) и подключён единый внешний model-ui.js с ранним выходом вне Диктофона (заодно заработала кнопка «Проверить» для ключей Groq/Gemini); в ru-tweaks.js убраны синхронный fs.readFileSync с диска и полный TreeWalker по всему document.body каждые 300 мс (введён кэш в памяти и точечная проверка только новых узлов); в окне обновлений добавлена кнопка «Пропустить эту сборку». ⚠ Пользователям на 140110/140111 (Program Files): для однократного перехода с багованного апдейтера запустите программу 1 раз от имени администратора и нажмите Delta — либо скачайте Setup.exe ниже.",
+    "Сборка 140116 (Windows + macOS · режим совместимости GPU для Windows 11 24H2 / NVIDIA + фиксы стабильности): в «Настройки → Шрифт и RU → Приватность и меню» добавлен переключатель режима графики («По умолчанию D3D11» / «Совместимость OpenGL + без GPU-композитинга» / «Без GPU») с кнопкой мгновенного перезапуска — устраняет зависания окна и падение до 0,5 FPS из-за конфликта Electron 22 + DWM/MPO на Windows 11 24H2 и видеокартах NVIDIA (настройка хранится в ru-tweaks.json и не сбрасывается службой vivoSyncService.exe в config.ini); в startup.cjs обновлена версия PCSuiteVer=7.2.1; в окне входа (isWebviewLoading, Windows + macOS) добавлена защита от бесконечного спама исключений Invalid guestInstanceId при падении webview. ⚠ Пользователям на 140110/140111 (Program Files): для однократного перехода с багованного апдейтера запустите программу 1 раз от имени администратора и нажмите Delta — либо скачайте Setup.exe ниже.",
+    "Сборка 140115 (Windows + macOS · оптимизация производительности UI, фикс кнопки «Проверить» в Диктофоне и кнопка «Пропустить сборку»): устранён главный источник периодических тормозов и фризов интерфейса — вырезан устаревший инлайн-скрипт Диктофона из index.html, child-window.html и редактора Заметок TinyMCE (где MutationObserver без debounce вызывал принудительный reflow на каждое нажатие клавиши и скролл) и подключён единый внешний model-ui.js с ранним выходом вне Диктофона (заодно заработала кнопка «Проверить» для ключей Groq/Gemini); в ru-tweaks.js убраны синхронный fs.readFileSync с диска и полный TreeWalker по всему document.body каждые 300 мс (введён кэш в памяти и точечная проверка только новых узлов); в окне обновлений добавлена кнопка «Пропустить эту сборку».",
     "Сборка 140114 (Windows · перевод меню системного трея): переведено контекстное меню иконки Vivo Office Kit в системном трее Windows («打开主窗口» → «Открыть главное окно», «退出应用» → «Выйти из приложения», «加密锁定» → «Заблокировать приложение»), а также меню приложения и аварийный диалог сбоя в CN-режиме.",
     "Сборка 140113 (Windows · фикс UAC-запуска дельта-обновлений в Program Files): исправлен критический сбой в ru-updater.cjs, из-за которого при запуске программы от обычного пользователя (Medium Integrity после 140110) нажатие «Установить умное обновление и перезапустить» не открывало окно UAC и не применяло Delta.zip — 32-битный pcsuite.exe передавал путь Sysnative внутрь 64-битного PowerShell (где Sysnative не существует); также запуск воркера apply-delta.cjs переведён на .NET ProcessStartInfo с WaitForExit() (устранена гонка удаления временного скрипта), добавлено ожидание ответа UAC и понятное сообщение об ошибке при отмене UAC.",
     "Сборка 140112 (Windows + macOS · фикс перевода дублирования экрана и нативных модулей): восстановлен русский язык во всех нативных Qt-модулях 7.2.1 (дублирование экрана vivoScreen, виртуальная камера vivoCamera, звонки phonecall) без модификации подписанных DLL vivo — возвращены и расширены хуки handleExEnv и launchMirrorProcess (main.js + app-connection.js), добавлена синхронизация языковых ключей в базовом config.json для изолированного Global-профиля (ru-region-main.cjs) и защита пользовательского порядка вкладок (moduleSort) в CN-режиме.",
@@ -36,22 +37,22 @@
       "name": "VivoOfficeKit-7.2.1-RU14-Delta.zip",
       "title": "⚡ Умное быстрое обновление (Delta.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Delta.zip",
-      "size": 23455827,
-      "sha256": "5dbfede224477d42b8a92e5f1453e548d514017e4c3e264d68ebd48c6f0fbab0"
+      "size": 23457908,
+      "sha256": "be2992b32e746cf67571a80e23c83cf0d925916602d3a9072915bbc31954baa9"
     },
     "setup": {
       "name": "VivoOfficeKit-7.2.1-RU14-Setup.exe",
       "title": "Единый установщик (Setup.exe)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Setup.exe",
-      "size": 684174364,
-      "sha256": "7b0bd4afc5d22392d8962d3625ccef18d1fce678c3808aa107c26bc097cdeebc"
+      "size": 684176559,
+      "sha256": "9ace4f8cfc1f5870158488c564e9da0b65fadc2b434c99f7584595db95cd4517"
     },
     "portable": {
       "name": "VivoOfficeKit-7.2.1-RU14-Portable.zip",
       "title": "Portable-версия (Portable.zip)",
       "url": "https://github.com/Holy3holy-dev/VivoOfficeKit-RU/releases/download/v7.2.1-RU14/VivoOfficeKit-7.2.1-RU14-Portable.zip",
-      "size": 679105579,
-      "sha256": "3837c0e9c23015085afbc3a7ea5f7c2cc43472b53030640a5f4c278820a16826"
+      "size": 679108133,
+      "sha256": "50c970860814266884526b6050f6613e49caffd09b5f5c02fbc4f21113c18102"
     }
   }
 }
